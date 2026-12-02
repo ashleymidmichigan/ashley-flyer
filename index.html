@@ -25,7 +25,7 @@
   • The Breeze Collection artwork is one piece: the family photo, a dark-and-gold offer panel, and the television. The card also shows the badge "FREE 50\" Smart TV with purchase". The untouched family photo is img/18-family.jpg. The television is Samsung Belgium's product picture (CC BY 2.0, https://commons.wikimedia.org/wiki/File:Samsung_UE65F9005STXXE_front_black_20130613.jpg), a representative screen only. Do not name that brand or model on the card.
   • Stonemeade Sofa Chaise uses Ashley's official product photo, saved in img/ (source: https://cdn.ashley.com/assets/59504-18-HEAD-ON-SW-AGR.jpg, https://www.ashleyfurniture.com/p/stonemeade_sofa_chaise/5950418.html). Taupe is 5950418 and Nutmeg is 5950518. Do not hotlink the CDN file.
   • Maimz Loveseat is Ashley item 3290335, Sandstone (beige) fabric. The photo is saved in img/ from https://cdn.ashley.com/assets/32903-35-HEAD-ON-SW-P1-KO.jpg (page: https://www.ashleyfurniture.com/p/maimz_loveseat/3290335.html). Do not hotlink the CDN file. Clearance prices are Ashley red #C41230.
-  • Dahlmoore Power Reclining Sofa & Loveseat at $1699 shows the set. Ashley does not publish one text-free photo of both pieces, so the card image places the official head-on silos side by side on white: sofa U1320087 (https://cdn.ashley.com/assets/U13200-87-HEAD-ON-SW-P1-KO.jpg) and loveseat with console U1320096 (https://cdn.ashley.com/assets/U13200-96-HEAD-ON-SW-P1-KO.jpg). No wording is added. Do not hotlink the CDN files.
+  • Dahlmoore Power Reclining Sofa & Loveseat at $1699 uses the supplied room photo of the cream sofa and loveseat together. The picture has no wording. Keep both pieces fully visible.
   • Sale dates: type them into "dates" (e.g. "Oct 1 – Oct 31"); leave "" to hide.
   • Leave a store "phone" as "" to hide its call link.
   Keep the commas and quotes exactly as they are.
@@ -375,6 +375,8 @@
   a.card:focus-visible{outline:3px solid var(--gold);outline-offset:-5px}
   .card .ph{aspect-ratio:1/1;background:var(--sand);overflow:hidden}
   .card .ph img{display:block;width:100%;height:100%;object-fit:cover}
+  .card.clearance .ph{background:#fff}
+  .card.clearance .ph img{object-fit:contain}
   .card .info{padding:10px 12px 14px}
   .card .nm{font-weight:700;font-size:14px;line-height:1.25;color:var(--ink)}
   .card .ds{font-size:12px;color:var(--muted);margin-top:2px;line-height:1.3}
