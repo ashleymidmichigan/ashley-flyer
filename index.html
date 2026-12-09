@@ -493,6 +493,7 @@
 
   main{padding:16px 12px 8px}
   .grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+  .asis{grid-column:1 / -1;margin:0 0 4px;padding:14px 16px;border:2px solid #c41230;border-radius:12px;background:#fff;color:#c41230;font-weight:800;font-size:16px;line-height:1.4;text-align:center}
   .card{background:#fff;border-radius:16px;border:1px solid #e4e4e7;box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column;padding:0;text-align:left;font:inherit;color:inherit;cursor:pointer}
   a.card{text-decoration:none}
   a.card:focus-visible{outline:3px solid var(--gold);outline-offset:-5px}
@@ -589,7 +590,8 @@
   function render(){
     shown = d.offers.filter(function(o){return cur==='All'||o.category===cur});
     if(cur==='All') shown = shown.filter(function(o){return o.category==='Mattresses'}).concat(shown.filter(function(o){return o.category!=='Mattresses'}));
-    grid.innerHTML = shown.map(function(o,i){
+    var notice = cur==='Clearance Mattresses' ? '<p class="asis">These mattresses are sold AS IS. No returns. No exchanges. Final sale.</p>' : '';
+    grid.innerHTML = notice + shown.map(function(o,i){
       var money = o.was ? ('Was '+o.was+' now '+o.price) : (o.price || (o.prices?o.prices.map(function(p){return p.label+' '+p.price}).join(' / '):'') || o.badge || '');
       var sub = (o.desc && o.desc !== o.name) ? o.desc : '';
       var alt = [o.name, sub, money, o.terms==='Door Buster starts on Nov 25'?o.terms:''].filter(Boolean).join('. ');
