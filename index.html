@@ -590,7 +590,7 @@
   function render(){
     shown = d.offers.filter(function(o){return cur==='All'||o.category===cur});
     if(cur==='All') shown = shown.filter(function(o){return o.category==='Mattresses'}).concat(shown.filter(function(o){return o.category!=='Mattresses'}));
-    var notice = cur==='Clearance Mattresses' ? '<p class="asis">These mattresses are sold AS IS. No returns. No exchanges. Final sale.</p>' : '';
+    var notice = cur==='Clearance Mattresses' ? '<p class="asis">All clearance mattresses are sold as-is. All sales final, no returns or exchanges.</p>' : '';
     grid.innerHTML = notice + shown.map(function(o,i){
       var money = o.was ? ('Was '+o.was+' now '+o.price) : (o.price || (o.prices?o.prices.map(function(p){return p.label+' '+p.price}).join(' / '):'') || o.badge || '');
       var sub = (o.desc && o.desc !== o.name) ? o.desc : '';
